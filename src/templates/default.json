@@ -1,0 +1,31 @@
+{
+  "name": "default",
+  "title": "{period_title}",
+  "structure": [
+    {
+      "section": "工作完成情况",
+      "content": "{completed_tasks}"
+    },
+    {
+      "section": "进行中的工作",
+      "content": "{in_progress_tasks}"
+    },
+    {
+      "section": "遇到的挑战与解决方法",
+      "content": "【挑战】\n{challenges}\n\n【解决方法】\n{solutions}"
+    },
+    {
+      "section": "工作成果",
+      "content": "{achievements}"
+    },
+    {
+      "section": "下周计划",
+      "content": "{next_week_plans}"
+    },
+    {
+      "section": "反馈与建议",
+      "content": "{feedback}"
+    }
+  ],
+  "footer": "\n\n报告人: {reporter}\n日期: {report_date}"
+}

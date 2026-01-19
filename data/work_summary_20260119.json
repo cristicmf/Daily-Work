@@ -1,0 +1,51 @@
+{
+  "period": {
+    "start_date": "2026-01-19",
+    "end_date": "2026-01-19",
+    "title": "2026年01月19日 - 2026年01月19日 工作总结"
+  },
+  "fields": [
+    {
+      "name": "completed_tasks",
+      "label": "本周完成的工作",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "in_progress_tasks",
+      "label": "进行中的工作",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "challenges",
+      "label": "遇到的挑战",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "solutions",
+      "label": "解决方法",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "next_week_plans",
+      "label": "下周计划",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "achievements",
+      "label": "工作成果",
+      "type": "textarea",
+      "value": ""
+    },
+    {
+      "name": "feedback",
+      "label": "反馈与建议",
+      "type": "textarea",
+      "value": ""
+    }
+  ]
+}

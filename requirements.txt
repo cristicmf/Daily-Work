@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+python-dotenv
+pydantic
+pydantic-settings
+streamlit
+fpdf
+requests
